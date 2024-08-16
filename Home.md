@@ -15,11 +15,7 @@ The function saves the customers details to the customer db/table.
 The Add Customer function is based on .NET 8 and uses the MediatR design pattern.
 
 The Github repository is integrated with Azure to provide continuous integration and continuous deployment (CI/CD) to an Azure Function.
-
-The workflow that carries out the CI/CD also executes a Postman collection of tests on the deployed function.
-
-
-
+  
 ### Code
 
 The code for **mos-customer-az-function** can be found at [code](https://github.com/HammerheadShark666/mos-customer-az-function)
