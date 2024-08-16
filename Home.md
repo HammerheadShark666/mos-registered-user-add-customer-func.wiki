@@ -8,9 +8,7 @@ The function saves the customers details to the customer db/table.
 
 &nbsp;  
   
-![Add Customer Function](https://github.com/user-attachments/assets/3fb30256-bdbc-4992-90c2-daaf6fcb701e)
- 
-![Register 2](https://github.com/user-attachments/assets/ef293340-43d0-46a4-8570-e640b4425823)
+![Add Customer Function](https://github.com/user-attachments/assets/3fb30256-bdbc-4992-90c2-daaf6fcb701e) 
 
 The Add Customer function is based on .NET 8 and uses the MediatR design pattern.
 
