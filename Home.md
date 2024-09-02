@@ -1,6 +1,6 @@
-### Azure Function - Add Customer (**mos-customer-az-function**)
+### Azure Function - Add Customer (**mos-registered-user-add-customer-func**)
 
-The mos-customer-az-function is a service bus triggered Azure function.  
+The **mos-registered-user-add-customer-func** is a service bus triggered Azure function.  
 
 The function picks up user messages from the service bus queue **sbq-registered-user-customer**, that were put on by the register function and creates the customer records.
 
@@ -16,4 +16,4 @@ The Github repository is integrated with Azure to provide continuous integration
   
 ### Code
 
-The code for **mos-customer-az-function** can be found at [code](https://github.com/HammerheadShark666/mos-customer-az-function)
+The code for **mos-registered-user-add-customer-func** can be found at [code](https://github.com/HammerheadShark666/mos-registered-user-add-customer-func)
