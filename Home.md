@@ -2,7 +2,7 @@
 
 The **mos-registered-user-add-customer-func** is a service bus triggered Azure function.  
 
-The function picks up user messages from the service bus queue **sbq-registered-user-customer**, that were put on by the register function and creates the customer records.
+The function picks up user messages from the service bus Service Bus (**sbns-microservices-order-system**) queue **sbq-registered-user-customer**, that were put on by the register function and creates the customer records.
 
 The function saves the customers details to the customer database/table.
 
